@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"name": "Estaciones FR",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "field_1": "ATE", "lat": 43.086, "long": -0.7, "z": 480 }, "geometry": { "type": "Point", "coordinates": [ -0.7, 43.086 ] } },
+{ "type": "Feature", "properties": { "field_1": "FILF", "lat": 42.56017, "long": 2.41717, "z": 850 }, "geometry": { "type": "Point", "coordinates": [ 2.41717, 42.56017 ] } },
+{ "type": "Feature", "properties": { "field_1": "MLS", "lat": 42.956, "long": 1.095, "z": 450 }, "geometry": { "type": "Point", "coordinates": [ 1.095, 42.956 ] } },
+{ "type": "Feature", "properties": { "field_1": "PYLO", "lat": 43.098, "long": -0.048, "z": 410 }, "geometry": { "type": "Point", "coordinates": [ -0.048, 43.098 ] } },
+{ "type": "Feature", "properties": { "field_1": "SJAF", "lat": 42.485, "long": 2.882, "z": 450 }, "geometry": { "type": "Point", "coordinates": [ 2.882, 42.485 ] } },
+{ "type": "Feature", "properties": { "field_1": "TERF", "lat": 43.67883, "long": -1.11317, "z": 35 }, "geometry": { "type": "Point", "coordinates": [ -1.11317, 43.67883 ] } },
+{ "type": "Feature", "properties": { "field_1": "URDF", "lat": 43.43833, "long": -0.59317, "z": 120 }, "geometry": { "type": "Point", "coordinates": [ -0.59317, 43.43833 ] } },
+{ "type": "Feature", "properties": { "field_1": "VIEF", "lat": 42.8825, "long": 0.022833333333333001, "z": 1000 }, "geometry": { "type": "Point", "coordinates": [ 0.022833333333333, 42.8825 ] } }
+]
+}
